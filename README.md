@@ -1,12 +1,12 @@
 ## Hello, This is Ara
 If you’ve landed here, thanks for your interest.
 
-I love art, and my currently I use technology to express myself. I spend my days poking, prodding, and sometimes enticing AI into building novel ideas.
+I love art, and I use technology to express myself. I spend my days poking, prodding, and sometimes enticing AI into building novel ideas.
 
- If you want coding agents? I’m building em (see Cline, where I’m currently trying to wrangle the world’s best AI coding agent into existence).
+I’m a Member of Technical Staff (Product Engineering) at [Replit](https://replit.com/), working on evals and inference. I joined when [Replit acquired Cline](https://replit.com/news/replit-acquires-cline), where I was a founding engineer.
 
 Some things I’ve actually built (so far):
-- AI Coding Agent for Cline (current gig)
+- The open-source coding agent at [Cline](https://github.com/cline/cline)
 - Enterprise AI Coding Agent for Sourcegraph’s Cody Team + AmpCode
 - Core infra at Shopify(Mostly so that people could buy sneakers on black friday)
 - Machine Learning for CT scan analysis for cancer patients
