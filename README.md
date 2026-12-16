@@ -5,6 +5,8 @@ I love art, and I use technology to express myself. I spend my days poking, prod
 
 I’m a Member of Technical Staff at [Replit](https://replit.com/), working on evals and inference. I joined when [Replit acquired Cline](https://replit.com/news/replit-acquires-cline), where I was a founding engineer.
 
+[Résumé (PDF)](https://arafatkatze.com/assets/pdf/arafat_khan_resume.pdf)
+
 Some things I’ve actually built (so far):
 - The open-source coding agent at [Cline](https://github.com/cline/cline)
 - Enterprise AI Coding Agent for Sourcegraph’s Cody Team + AmpCode
