@@ -3,7 +3,7 @@ If you’ve landed here, thanks for your interest.
 
 I love art, and I use technology to express myself. I spend my days poking, prodding, and sometimes enticing AI into building novel ideas.
 
-I’m a Member of Technical Staff (Product Engineering) at [Replit](https://replit.com/), working on evals and inference. I joined when [Replit acquired Cline](https://replit.com/news/replit-acquires-cline), where I was a founding engineer.
+I’m a Member of Technical Staff at [Replit](https://replit.com/), working on evals and inference. I joined when [Replit acquired Cline](https://replit.com/news/replit-acquires-cline), where I was a founding engineer.
 
 Some things I’ve actually built (so far):
 - The open-source coding agent at [Cline](https://github.com/cline/cline)
